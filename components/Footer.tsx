@@ -5,13 +5,14 @@ const Footer: React.FC = () => {
     <footer className="bg-primary text-white pt-24 pb-12 border-t border-white/5 transition-colors">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
-          
+
           <div className="flex flex-col gap-6">
             <div className="flex items-center gap-3">
-              <div className="flex size-10 items-center justify-center rounded-lg bg-secondary text-white">
-                <span className="material-symbols-outlined">restaurant</span>
-              </div>
-              <span className="text-2xl font-black tracking-tight">Norte Alimentos</span>
+              <img
+                src="/logo-norte.png"
+                alt="Norte Alimentos"
+                className="h-16 w-auto object-contain"
+              />
             </div>
             <p className="text-slate-400 font-medium leading-relaxed">
               Distribución integral de alimentos para el canal HORECA. Calidad, servicio y compromiso logístico desde 1998.
@@ -50,7 +51,7 @@ const Footer: React.FC = () => {
           <div>
             <h3 className="font-black text-lg mb-8 text-secondary uppercase tracking-widest">Depósito</h3>
             <p className="text-slate-400 font-bold leading-relaxed">
-              Zona Norte, Buenos Aires<br/>
+              Zona Norte, Buenos Aires<br />
               Lun a Vie: 09:00 - 17:00hs
             </p>
           </div>
